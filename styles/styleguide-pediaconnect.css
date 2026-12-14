@@ -106,6 +106,7 @@
       --button-rainbow-green: hsl(168 47% 84%);
       --button-rainbow-pink: hsl(322 65% 82%);
       --button-rainbow-blue: hsl(201 65% 85%);
+      --rainbowbtn-background: hsl(0 0% 90%);
 
 
       /* color-scheme set rainbow buttons darkmode*/
