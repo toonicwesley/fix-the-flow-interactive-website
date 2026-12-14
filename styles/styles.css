@@ -418,16 +418,12 @@ footer {
 
 /* Events page */
 
-.scroll-grid-events ul {
+.scroll-grid-events dl {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 5%;
-    padding-right: 5%;
-    padding-bottom: 5%;
-    scrollbar-width: none;
+    gap: 1%;
 }
 
-.scroll-grid-events li:nth-of-type(even) {
+.scroll-grid-events dd {
     flex-shrink: 0;
     position: relative;
     padding: 2rem 1rem;
@@ -444,10 +440,13 @@ footer {
     justify-self: center;
 }
 
-.scroll-grid-events li:nth-of-type(odd) {
+.scroll-grid-events dt {
     list-style: none;
     text-align: center;
+    font-weight: bold;
+    font-size: 1.5rem;
 }
+
 
 .scroll-grid-events h3 {
     grid-column: 1;
@@ -470,14 +469,6 @@ footer {
 
 .scroll-grid-events .menu {
     grid-column: 3;
-}
-
-.scroll-grid-events p {
-    grid-column: 1 / -1;
-    padding-right: 10%;
-    grid-row: 2;
-    font-weight: bold;
-    font-size: 1.5rem;
 }
 
 .scroll-grid-events button {
